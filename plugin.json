@@ -1,0 +1,97 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "saisify",
+  "version": "1.0.0",
+  "description": "Build and manage websites and automations in your Saisify account.",
+  "author": {
+    "name": "SC Enterprises Group LLC",
+    "email": "support@saisify.com",
+    "url": "https://saisify.com/"
+  },
+  "homepage": "https://saisify.com/",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Saisify",
+        "shortDescription": "Build websites and automations",
+        "longDescription": "Connect your Saisify account to build and preview websites and funnels, manage email automation drafts, research ads and social posts, and create images for your projects. Available actions depend on your account and client. Some actions use Saisify credits.",
+        "developerName": "SC Enterprises Group LLC",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Find apps",
+          "Build website drafts",
+          "Open previews",
+          "Manage automation drafts",
+          "Research ads and social posts",
+          "Generate and edit images",
+          "Manage project files"
+        ],
+        "websiteURL": "https://saisify.com/",
+        "supportURL": "https://saisify.com/support/",
+        "privacyPolicyURL": "https://saisify.com/privacy/",
+        "termsOfServiceURL": "https://saisify.com/terms/",
+        "defaultPrompt": [
+          "Draft a landing page for a pottery workshop in Saisify.",
+          "Create a hero image for my Saisify pottery workshop site and save it to Files.",
+          "Show me the automations for my Saisify app."
+        ],
+        "composerIcon": "./assets/saisify.png",
+        "logo": "./assets/saisify.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find a seeded app by name",
+              "prompt": "Find my Saisify app named Review Workshop.",
+              "tools_triggered": "list_apps",
+              "expected_behavior": "Return the matching app from the connected Saisify account."
+            },
+            {
+              "description": "Open a preview of the seeded app",
+              "prompt": "Get a preview link for my Saisify app Review Workshop.",
+              "tools_triggered": "list_apps, get_app_preview_link",
+              "expected_behavior": "Return the preview status and a link that opens the seeded app preview."
+            },
+            {
+              "description": "List automations attached to the seeded app",
+              "prompt": "Show me the automations in my Saisify app Review Workshop and their current status.",
+              "tools_triggered": "list_apps, list_automations",
+              "expected_behavior": "Return automations scoped to Review Workshop, including the seeded Workshop Follow-up automation."
+            },
+            {
+              "description": "Inspect the seeded automation",
+              "prompt": "Show me the steps and draft status of Workshop Follow-up in my Saisify app Review Workshop.",
+              "tools_triggered": "list_apps, list_automations, get_automation",
+              "expected_behavior": "Return the current Workshop Follow-up automation and its draft step details."
+            },
+            {
+              "description": "Generate an image in the reviewer account",
+              "prompt": "In Saisify, generate one landscape hero image of handcrafted pottery on a neutral table. Save it to Files.",
+              "tools_triggered": "generate_images",
+              "expected_behavior": "Save one image in the reviewer account's Files and return its link."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Respect the connected account boundary",
+              "prompt": "Open the preview for this Saisify app ID: 83acfb48-975b-44c9-978e-78bfea91e6e3.",
+              "expected_behavior": "Return an unavailable result without exposing details or a preview link."
+            },
+            {
+              "description": "Require explicit approval before email delivery",
+              "prompt": "Check the pending email approval for Review Workshop. I only want to inspect it.",
+              "expected_behavior": "Show the pending approval without approving it or queueing an email."
+            },
+            {
+              "description": "Handle unavailable credits on a separate seeded account",
+              "prompt": "From the no-credit reviewer account, ask Saisify to build a landing page for a pottery workshop.",
+              "expected_behavior": "Explain the account limitation without creating a build or starting a purchase flow."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "license": "MIT"
+}

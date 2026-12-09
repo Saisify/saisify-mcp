@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "saisify": {
+      "type": "streamable-http",
+      "url": "https://app.saisify.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://app.saisify.com/oauth/authorize/",
+            "tokenUrl": "https://app.saisify.com/oauth/token/",
+            "registrationUrl": "https://app.saisify.com/oauth/register/",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}
