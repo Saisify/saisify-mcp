@@ -6,7 +6,7 @@ Saisify connects your account to AI clients so you can build and publish website
 | --- | --- |
 | ChatGPT and Codex | Build the plugin ZIP below for dashboard upload. For testing, add the hosted endpoint as a custom MCP server where your workspace permits it. |
 | Other MCP clients | Add `https://app.saisify.com/mcp` as a remote Streamable HTTP MCP server and sign in to Saisify using OAuth. |
-| Claude | Use the [Saisify Claude plugin](https://github.com/Saisify/saisify-claude-plugin). Its endpoint, `https://app.saisify.com/claude-mcp`, has its own tool catalog. |
+| Claude | Open Customize, then Connectors, click +, then Add custom connector. Name it Saisify, paste `https://app.saisify.com/mcp` and sign in to Saisify. In Claude Code, run `claude mcp add --transport http saisify https://app.saisify.com/mcp`, then `/mcp` to sign in. |
 
 The [standard MCP config](clients/mcp.json) is available for clients that accept the Agent Plugins schema. The root `mcp.json` includes the OpenAI OAuth fields required for directory upload.
 
@@ -21,7 +21,7 @@ Tool availability depends on your client, the server's advertised catalog, and y
 - [Create and manage images](skills/create-and-manage-images/SKILL.md) covers generation, edits, upscaling, background removal and app placement.
 - [Manage project files](skills/manage-project-files/SKILL.md) covers file discovery, private downloads, and supported uploads and attachments.
 
-Call individually advertised tools directly. Use their live schemas for one-step actions and account-specific capabilities such as checking credits, searching a linked knowledge base, or reading platform reference material. The OpenAI package covers the six workflows above. The four original workflows were adapted from the [Saisify Claude plugin](https://github.com/Saisify/saisify-claude-plugin).
+Call individually advertised tools directly. Use their live schemas for one-step actions and account-specific capabilities such as checking credits, searching a linked knowledge base, or reading platform reference material. The OpenAI package covers the six workflows above.
 
 ## Build the plugin ZIP
 
@@ -33,4 +33,4 @@ Upload the ZIP in the [OpenAI Platform Plugins dashboard](https://platform.opena
 
 ## Reviewer fixtures
 
-Use a synthetic account with image generation access and enough credits for the walkthrough. Seed an app named Review Workshop with a working preview, an automation named Workshop Follow-up, and a pending email approval with a test recipient. Test the separate no-credit scenario with an account that can connect. Run the five positive and three negative cases against the deployed endpoint before using them in the portal.
+Use a synthetic account on a paid plan that stays active through review, with image generation access and enough credits for one image. Seed an app named Review Workshop with a saved build and a working preview, and an automation in it named Workshop Follow-up. Run the five positive and three negative cases in `plugin.json` against the deployed endpoint before using them in the portal.
