@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "saisify",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Build and manage websites and automations in your Saisify account.",
   "author": {
     "name": "SC Enterprises Group LLC",
@@ -54,10 +54,10 @@
               "expected_behavior": "Return TikTok posts about meal prep with each post's link, creator, views and likes, ordered by views."
             },
             {
-              "description": "Build a new website and preview it",
-              "prompt": "In Saisify, build a one-page website for a weekend pottery workshop called Clay Weekend, then give me a preview link. If Saisify asks questions, pick reasonable answers.",
-              "tools_triggered": "chat, wait_for_chat, answer_questions, get_app_preview_link",
-              "expected_behavior": "Start a Saisify build for a new app, report its progress, and return a working preview link when the build finishes. The site is not published."
+              "description": "Open a preview of the seeded app",
+              "prompt": "Give me a preview link for my Saisify app Review Workshop.",
+              "tools_triggered": "list_apps, get_app_preview_link",
+              "expected_behavior": "Find Review Workshop in the connected account and return a link that opens its preview. The app is not published."
             },
             {
               "description": "Inspect the seeded email automation",

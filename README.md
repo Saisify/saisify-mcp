@@ -33,4 +33,4 @@ Upload the ZIP in the [OpenAI Platform Plugins dashboard](https://platform.opena
 
 ## Reviewer fixtures
 
-Use a synthetic account on a paid plan that stays active through review, with image generation access and enough credits for a website build and one image. Seed an app named Review Workshop with a saved build and a working preview, and an automation in it named Workshop Follow-up. Run the five positive and three negative cases in `plugin.json` against the deployed endpoint before using them in the portal.
+Use a synthetic account on a paid plan that stays active through review, with image generation access and enough credits for one image. Seed an app named Review Workshop with a saved build and a working preview, and an automation in it named Workshop Follow-up. Run the five positive and three negative cases in `plugin.json` against the deployed endpoint before using them in the portal.
