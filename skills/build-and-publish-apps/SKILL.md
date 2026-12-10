@@ -15,3 +15,5 @@ For publication, use `publish_app` with `action: "review"` and show the exact ap
 For custom domains, read `get_app_domains`, confirm the requested hostname, use `connect_app_domain`, then relay the DNS records exactly. Report saved configuration and observed verification separately using `check_app_domain`. For sending domains, use `get_email_domains` and `check_email_domain`, then set the verified domain the user chose with `set_app_sending_domain`.
 
 Use `get_app_results` for page views, lead submissions, and recorded orders. Report the date range returned by Saisify.
+
+If a tool reports that the account cannot run an action or lacks credits, relay Saisify's message and any link it returned as given. Do not suggest plans, prices, trials or upgrades yourself.

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "saisify",
-  "version": "1.0.2",
-  "description": "Build and manage websites and automations in your Saisify account.",
+  "version": "1.0.3",
+  "description": "Build websites and funnels, run email automations, and research ads and social posts from your Saisify account.",
   "author": {
     "name": "SC Enterprises Group LLC",
     "email": "support@saisify.com",
@@ -13,17 +13,20 @@
     "com.openai": {
       "interface": {
         "displayName": "Saisify",
-        "shortDescription": "Build websites and automations",
-        "longDescription": "Connect your Saisify account to build and preview websites and funnels, manage email automation drafts, research ads and social posts, and create images for your projects. Available actions depend on your account and client. Some actions use Saisify credits.",
+        "shortDescription": "Websites, funnels and emails",
+        "longDescription": "Saisify is where creators, coaches and small businesses build the pages and emails that sell their offers. Connect your Saisify account to work on them from a conversation.\n\nWhat you can do:\n- Describe a website, landing page or funnel and have Saisify build it, then open a preview link.\n- Publish an app and connect your own domain when you are ready.\n- Create and edit email automations, review what is waiting for your approval, and check results.\n- Research ads and social posts in your market and turn what you find into hooks, copy and creative briefs.\n- Create and edit images and save them to your Saisify Files or into a project.\n- Find, download and attach project files.\n\nWho it is for: people who sell courses, coaching, digital products or services online and want to go from an idea to a live page and follow-up emails in one place.\n\nGood to know: you sign in to an existing Saisify account. The actions you can run depend on your account, and some use credits from it. A build never goes live on its own. Publishing an app and turning on email sending are separate steps that you confirm.",
         "developerName": "SC Enterprises Group LLC",
-        "category": "Developer Tools",
+        "category": "Productivity",
         "capabilities": [
-          "Find apps",
-          "Build website drafts",
-          "Open previews",
-          "Manage automation drafts",
+          "Build websites, landing pages and funnels",
+          "Preview and publish apps",
+          "Connect a custom domain",
+          "Create and edit email automations",
+          "Review pending approvals",
+          "Check page views, leads and orders",
           "Research ads and social posts",
-          "Generate and edit images",
+          "Write ad copy and creative briefs",
+          "Create and edit images",
           "Manage project files"
         ],
         "websiteURL": "https://saisify.com/",
@@ -31,28 +34,17 @@
         "privacyPolicyURL": "https://saisify.com/privacy/",
         "termsOfServiceURL": "https://saisify.com/terms/",
         "defaultPrompt": [
-          "Draft a landing page for a pottery workshop in Saisify.",
-          "Create a hero image for my Saisify pottery workshop site and save it to Files.",
-          "Show me the automations for my Saisify app."
+          "Build a landing page in Saisify for my 6-week pottery course and give me a preview link.",
+          "Show the email automations in my Saisify app and anything waiting for my approval.",
+          "Find active ads for meal prep delivery with Saisify and summarize the hooks they share."
         ],
+        "brandColor": "#8000FF",
         "composerIcon": "./assets/saisify.png",
         "logo": "./assets/saisify.png"
       },
       "review": {
         "test_cases": {
           "positive": [
-            {
-              "description": "Research active ads in a niche",
-              "prompt": "Use Saisify to find active ads in the United States for meal prep delivery, then summarize the hooks they have in common.",
-              "tools_triggered": "search_ad_library",
-              "expected_behavior": "Return active ads for meal prep delivery, each with the advertiser, ad text, start date and a link, followed by a short summary of the recurring hooks."
-            },
-            {
-              "description": "Find top social posts on a topic",
-              "prompt": "Use Saisify to search TikTok for posts about meal prep and show me the five with the most views.",
-              "tools_triggered": "search_social_posts",
-              "expected_behavior": "Return TikTok posts about meal prep with each post's link, creator, views and likes, ordered by views."
-            },
             {
               "description": "Open a preview of the seeded app",
               "prompt": "Give me a preview link for my Saisify app Review Workshop.",
@@ -70,6 +62,18 @@
               "prompt": "In Saisify, generate one landscape hero image of handcrafted pottery on a neutral table. Save it to Files.",
               "tools_triggered": "generate_images",
               "expected_behavior": "Save one image in the reviewer account's Files and return its link."
+            },
+            {
+              "description": "Research active ads in a niche",
+              "prompt": "Use Saisify to find active ads in the United States for meal prep delivery, then summarize the hooks they have in common.",
+              "tools_triggered": "search_ad_library",
+              "expected_behavior": "Return active ads for meal prep delivery, each with the advertiser, ad text, start date and a link, followed by a short summary of the recurring hooks."
+            },
+            {
+              "description": "Find top social posts on a topic",
+              "prompt": "Use Saisify to search TikTok for posts about meal prep and show me the five with the most views.",
+              "tools_triggered": "search_social_posts",
+              "expected_behavior": "Return TikTok posts about meal prep with each post's link, creator, views and likes, ordered by views."
             }
           ],
           "negative": [

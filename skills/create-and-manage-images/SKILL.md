@@ -13,3 +13,5 @@ Use the image tools individually when the current Saisify connection advertises 
 - **Place in an app.** Pass the confirmed `app_id` on the initial image call when the user wants it copied to the project. Verify `project_path` in the result. If you get a saved `file_id` and `placement_error`, share the Files result and report the placement failure. Avoid starting another paid generation just to retry placement.
 
 Share the returned `open_link` and state where the assets were saved. If a tool refuses the operation or the client does not offer it, report the specific limitation. Share any saved result the server returned. Keep customer imagery and references within the scope the user authorized.
+
+If a tool reports that the account cannot run an action or lacks credits, relay Saisify's message and any link it returned as given. Do not suggest plans, prices, trials or upgrades yourself.
