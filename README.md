@@ -20,7 +20,7 @@ Tool availability depends on your client, the server's advertised catalog, and y
 - [Write ad creative](skills/write-ad-creative/SKILL.md) covers source-grounded copy, scripts and visual briefs.
 - [Create and manage images](skills/create-and-manage-images/SKILL.md) covers generation, edits, upscaling, background removal and app placement.
 - [Manage project files](skills/manage-project-files/SKILL.md) covers file discovery, private downloads, and supported uploads and attachments.
-- [Create voice recordings](skills/create-voice-recordings/SKILL.md) covers choosing a voice and a voice model, turning text into speech, and reading the saved result.
+- [Create voice recordings](skills/create-voice-recordings/SKILL.md) covers choosing a voice and a voice model, turning text into speech with optional captions, saving how words are pronounced, and reading the saved result.
 
 Call individually advertised tools directly. Use their live schemas for one-step actions and account-specific capabilities such as checking credits, searching a linked knowledge base, or reading platform reference material. The OpenAI package covers the seven workflows above.
 
