@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "saisify",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Build websites and funnels, run email automations, and research ads and social posts from your Saisify account.",
   "author": {
     "name": "SC Enterprises Group LLC",
