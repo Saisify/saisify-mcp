@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "saisify",
-  "version": "1.0.4",
-  "description": "Build websites and funnels, run email automations, and research ads and social posts from your Saisify account.",
+  "version": "1.1.0",
+  "description": "Build websites and funnels, make video ads, images and voice, run email automations, and research ads and social posts from your Saisify account.",
   "author": {
     "name": "SC Enterprises Group LLC",
     "email": "support@saisify.com",
@@ -13,8 +13,8 @@
     "com.openai": {
       "interface": {
         "displayName": "Saisify",
-        "shortDescription": "Websites, funnels and emails",
-        "longDescription": "Saisify is where creators, coaches and small businesses build the pages and emails that sell their offers. Connect your Saisify account to work on them from a conversation.\n\nWhat you can do:\n- Describe a website, landing page or funnel and have Saisify build it, then open a preview link.\n- Publish an app and connect your own domain when you are ready.\n- Create and edit email automations, review what is waiting for your approval, and check results.\n- Research ads and social posts in your market and turn what you find into hooks, copy and creative briefs.\n- Create and edit images and save them to your Saisify Files or into a project.\n- Find, download and attach project files.\n\nWho it is for: people who sell courses, coaching, digital products or services online and want to go from an idea to a live page and follow-up emails in one place.\n\nGood to know: you sign in to an existing Saisify account. The actions you can run depend on your account, and some use credits from it. A build never goes live on its own. Publishing an app and turning on email sending are separate steps that you confirm.",
+        "shortDescription": "Websites, video ads and emails",
+        "longDescription": "Saisify is where creators, coaches and small businesses build the pages, ads and emails that sell their offers. Connect your Saisify account to work on them from a conversation.\n\nWhat you can do:\n- Describe a website, landing page or funnel and have Saisify build it, or write the files yourself, then open a preview link.\n- Publish an app and connect your own domain when you are ready.\n- Create and edit email automations, review what is waiting for your approval, and check results.\n- Research ads and social posts in your market and turn what you find into hooks, copy and creative briefs.\n- Make a video ad with an invented presenter, a script you choose, a voice and captions. You see the most it can cost before you order.\n- Create and edit images, voice recordings and sound effects, saved to your Saisify Files.\n- Upload, sort, download and attach files, and put them on your site.\n\nWho it is for: people who sell courses, coaching, digital products or services online and want to go from an idea to a live page and follow-up emails in one place.\n\nGood to know: you sign in to an existing Saisify account. The actions you can run depend on your account, and some use credits from it. A build never goes live on its own. Publishing an app and turning on email sending are separate steps that you confirm.",
         "developerName": "SC Enterprises Group LLC",
         "category": "Productivity",
         "capabilities": [
@@ -26,7 +26,9 @@
           "Check page views, leads and orders",
           "Research ads and social posts",
           "Write ad copy and creative briefs",
+          "Make, review and edit video ads",
           "Create and edit images",
+          "Create voice recordings and sound effects",
           "Manage project files"
         ],
         "websiteURL": "https://saisify.com/",
