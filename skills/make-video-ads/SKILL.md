@@ -5,7 +5,7 @@ description: Make, copy, review and edit video ads with Saisify, with an invente
 
 # Make video ads with Saisify
 
-These tools make a finished ad: the script, the presenter, the filmed shots, the voice, the cuts and the captions. Place the orders yourself. A `chat` cannot place them for you. When the connection offers `list_skills` and `use_skill`, read Saisify's own guide to video ads before the first ad: it is always current.
+These tools make a finished ad: the script, the presenter, the filmed shots, the voice, the cuts and the captions. Place the orders yourself with them. When the connection does not list these tools, ask for the ad in a `chat`: Saisify can place the order there. When the connection offers `list_skills` and `use_skill`, read Saisify's own guide to video ads before the first ad: it is always current.
 
 ## Choose where to start
 
